@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BloodLink — Blood Donation Web Application
+
+## Overview
+
+BloodLink is a blood donation web application built by Abdallah with Next.js, React, and TypeScript. It provides account registration and login, user profiles, blood-request pages, a dashboard, and a contact page, backed by MongoDB models for users, blood requests, and contact messages.
+
+## Features
+
+- Registration, login, and profile pages
+- Blood-request creation and listing pages
+- Dashboard page for signed-in users
+- Contact page and contact API route
+- API routes for users, blood requests, and contact messages
+- Email utility and JWT-based authentication helpers
+- Reusable header, footer, and loading components
+
+## Tech Stack
+
+- Next.js 15 and React 19
+- TypeScript
+- MongoDB with Mongoose
+- JWT authentication helpers and bcryptjs
+- Nodemailer
+- Chakra UI and Tailwind CSS
+
+## What Abdallah Built
+
+Abdallah built the Next.js app structure, pages and API routes, MongoDB/Mongoose models, authentication and email utilities, and the shared UI components for this blood donation platform.
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000 in your browser. Configure the required environment variables for your database and email settings in a local `.env` file before running the app; do not commit secrets.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Screenshots / Demo
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+TODO: Add screenshots and a live demo link.
